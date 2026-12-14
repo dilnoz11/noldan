@@ -6,7 +6,9 @@ app=Flask(__name__)
 def homepage():
     return render_template('homepage.html')
 
-
+@app.route('/misali')
+def misalipage():
+    return render_template('misali.html')
 
 if __name__=='__main__':
     app.run(debug=True)
